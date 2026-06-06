@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "JABBO CMS v2.5",
+    "type": "CMS Habbo",
+    "date": "2024-05-12",
+    "thumbnail": "assets/img/jabbo.jpg",
+    "description": "CMS rétro Habbo complet, modernisé, sécurisé, avec intégration Arcturus, système de thèmes et modules dynamiques.",
+    "technologies": ["PHP", "MySQL", "Arcturus", "TailwindCSS"],
+    "links": {
+      "demo": "",
+      "code": "https://github.com/tonpseudo/jabbo-cms"
+    }
+  },
+  {
+    "id": 2,
+    "name": "OrionCMS Modern Edition",
+    "type": "CMS Habbo",
+    "date": "2024-02-01",
+    "thumbnail": "assets/img/orion.jpg",
+    "description": "Refonte moderne d’OrionCMS avec UI minimaliste, dark mode, modules JSON et compatibilité PHP 8.3.",
+    "technologies": ["PHP 8.3", "MySQL", "SCSS", "JavaScript"],
+    "links": {
+      "demo": "",
+      "code": "https://github.com/tonpseudo/orioncms-modern"
+    }
+  },
+  {
+    "id": 3,
+    "name": "PlusCMS Rework",
+    "type": "CMS Habbo",
+    "date": "2023-12-10",
+    "thumbnail": "assets/img/pluscms.jpg",
+    "description": "Version remasterisée de PlusCMS avec sécurité renforcée, modules réécrits et design responsive.",
+    "technologies": ["PHP", "MySQL", "Bootstrap", "jQuery"],
+    "links": {
+      "demo": "",
+      "code": "https://github.com/tonpseudo/pluscms-rework"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Arcturus Emulator Tools",
+    "type": "Logiciel",
+    "date": "2024-01-15",
+    "thumbnail": "assets/img/arcturus-tools.jpg",
+    "description": "Suite d’outils pour Arcturus : gestion des items, fix automatiques, logs viewer et pack d’optimisation.",
+    "technologies": ["Java", "Electron", "Node.js"],
+    "links": {
+      "demo": "",
+      "code": "https://github.com/tonpseudo/arcturus-tools"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Morningstar Emulator Dashboard",
+    "type": "Application web",
+    "date": "2024-03-20",
+    "thumbnail": "assets/img/morningstar.jpg",
+    "description": "Dashboard moderne pour gérer Morningstar Emulator : stats, logs, utilisateurs, rooms, badges.",
+    "technologies": ["React", "TailwindCSS", "Node.js"],
+    "links": {
+      "demo": "",
+      "code": "https://github.com/tonpseudo/morningstar-dashboard"
+    }
+  },
+  {
+    "id": 6,
+    "name": "RetroCMS Builder",
+    "type": "Logiciel",
+    "date": "2023-09-18",
+    "thumbnail": "assets/img/builder.jpg",
+    "description": "Générateur de CMS Habbo automatisé : installation, configuration, thèmes, modules et patchs.",
+    "technologies": ["Electron", "Node.js", "SQLite"],
+    "links": {
+      "demo": "",
+      "code": "https://github.com/tonpseudo/retrocms-builder"
+    }
+  }
+]
